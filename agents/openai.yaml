@@ -1,0 +1,4 @@
+interface:
+  display_name: "DDD V2.0 · Doc-Driven Development"
+  short_description: "Plan, build, verify and hand off software with lean docs"
+  default_prompt: "Use $doc-driven-dev-v2 to inspect this project and deliver the next requested user journey with verification evidence."
